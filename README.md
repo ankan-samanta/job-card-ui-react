@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
@@ -14,3 +15,7 @@ The React Compiler is not enabled on this template because of its impact on dev 
 ## Expanding the ESLint configuration
 
 If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+=======
+# job-card-ui-react
+A modern Job Listing UI built with React featuring reusable job cards for top tech companies like Google, Amazon, Meta, Apple, Netflix, Microsoft, OpenAI, Uber and NVIDIA.
+>>>>>>> cb1a02bdc4f127b7a07b574a5b6ab27753743e62
